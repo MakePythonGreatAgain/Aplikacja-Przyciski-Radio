@@ -12,7 +12,7 @@ public class Pytanie
     private int indeksUdzielonejOdpowiedzi;
 
     //Konstruktor tresc i indeksODP
-    public Pytanie(String tresc, String odpd, String odpc,String odpa , String odpb , int indeksPoprawnejOdpowiedzi) {
+    public Pytanie(String tresc, String odpa, String odpb,String odpc , String odpd , int indeksPoprawnejOdpowiedzi) {
         this.tresc = tresc;
         odpowiedzi = new String[]{
                 odpa, odpb, odpc, odpd
